@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101820">
+  <meta name="description" content="Maquette responsive de Board Game Hub, une plateforme de jeux de société.">
+  <title>Board Game Hub — Jouez ensemble</title>
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body class="min-w-[320px] bg-[#101820] font-sans text-[#f5f7f8] antialiased">
+  <a class="absolute left-4 top-[-48px] bg-white p-2.5 text-[#101820] focus:top-3 focus:z-20 focus-visible:outline-3 focus-visible:outline-[#70d6b3] focus-visible:outline-offset-4" href="#contenu">Aller au contenu</a>
+  <header class="border-b border-[#344552]">
+    <div class="mx-auto flex min-h-[76px] w-full max-w-[1120px] items-center justify-between gap-6 px-5 max-[760px]:items-start max-[760px]:flex-col max-[760px]:justify-center max-[760px]:py-4 max-[520px]:px-[14px]">
+      <a class="text-[1.15rem] font-extrabold tracking-[-.03em] no-underline focus-visible:outline-3 focus-visible:outline-[#70d6b3] focus-visible:outline-offset-4" href="#" aria-label="Board Game Hub, accueil">BOARD<span class="text-[#ff765e]">GAME</span> HUB</a>
+      <nav class="flex items-center gap-6 max-[760px]:w-full max-[760px]:flex-wrap max-[760px]:gap-x-5 max-[760px]:gap-y-3.5" aria-label="Navigation principale">
+        <a class="text-[.95rem] text-[#b5c2cb] no-underline transition-colors duration-150 hover:text-white focus-visible:outline-3 focus-visible:outline-[#70d6b3] focus-visible:outline-offset-4 motion-reduce:transition-none" href="#jeux">Jeux</a>
+        <a class="text-[.95rem] text-[#b5c2cb] no-underline transition-colors duration-150 hover:text-white focus-visible:outline-3 focus-visible:outline-[#70d6b3] focus-visible:outline-offset-4 motion-reduce:transition-none" href="#classement">Classement</a>
+        <a class="text-[.95rem] text-[#b5c2cb] no-underline transition-colors duration-150 hover:text-white focus-visible:outline-3 focus-visible:outline-[#70d6b3] focus-visible:outline-offset-4 motion-reduce:transition-none" href="#connexion">Connexion</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenu" class="mx-auto w-full max-w-[1120px] px-5 pt-[54px] pb-[72px] max-[520px]:px-[14px] max-[520px]:pt-7">
+    <section class="grid grid-cols-[minmax(0,1.4fr)_minmax(220px,.6fr)] items-center gap-8 rounded-[24px] border border-[#344552] bg-[#1b2833] bg-[radial-gradient(ellipse_at_90%_10%,#35444e,transparent_44%)] p-9 max-[760px]:grid-cols-1 max-[760px]:p-[26px] max-[520px]:p-[22px]" aria-labelledby="titre-principal">
+      <div>
+        <span class="text-[.8rem] font-extrabold uppercase tracking-[.12em] text-[#70d6b3]">Votre prochaine partie commence ici</span>
+        <h1 id="titre-principal" class="my-3 max-w-[620px] text-[clamp(2.3rem,5vw,4rem)] leading-[1.04] tracking-[-.055em]">Un jeu, quelques minutes, un nouveau défi.</h1>
+        <p class="max-w-[560px] text-[1.08rem] leading-[1.65] text-[#b5c2cb]">Explorez des jeux de société, retrouvez vos catégories préférées et suivez votre progression partie après partie.</p>
+        <a class="inline-flex min-h-11 items-center justify-center rounded-[10px] bg-[#ff765e] px-[18px] font-[750] text-[#1c1918] no-underline transition-colors duration-150 hover:bg-[#ff927e] focus-visible:outline-3 focus-visible:outline-[#70d6b3] focus-visible:outline-offset-4 motion-reduce:transition-none" href="#jeux">Découvrir les jeux</a>
+      </div>
+      <div class="grid min-h-[190px] place-items-center rounded-[20px] border border-[#53636d] bg-[#15212a] text-[clamp(4rem,9vw,7rem)] max-[760px]:min-h-[130px]" aria-hidden="true">🎲 🧩</div>
+    </section>
+
+    <section id="jeux" aria-labelledby="titre-jeux">
+      <div class="mt-12 mb-[18px] flex items-end justify-between gap-4 max-[520px]:mt-9 max-[520px]:flex-col max-[520px]:items-start">
+        <div>
+          <span class="text-[.8rem] font-extrabold uppercase tracking-[.12em] text-[#70d6b3]">À vous de jouer</span>
+          <h2 id="titre-jeux" class="text-[1.65rem] tracking-[-.03em]">Jeux populaires</h2>
+        </div>
+        <p class="text-[#b5c2cb]">Choisissez votre prochain défi.</p>
+      </div>
+      <div class="grid grid-cols-3 gap-[18px] max-[760px]:grid-cols-2 max-[520px]:grid-cols-1">
+        <article class="flex min-h-[238px] flex-col rounded-[18px] border border-[#344552] bg-[#1b2833] p-[22px]">
+          <div class="flex items-center justify-between gap-3"><span class="text-[1.8rem]" aria-hidden="true">❌</span><span class="rounded-full border border-[#486457] px-2.5 py-1.5 text-[.78rem] text-[#70d6b3]">Stratégie</span></div>
+          <h3 class="mt-[18px] mb-2 text-[1.2rem]">Morpion</h3>
+          <p class="mb-[22px] leading-[1.55] text-[#b5c2cb]">Anticipez les coups et alignez trois symboles pour gagner.</p>
+          <a class="mt-auto font-[750] text-[#ff765e] no-underline transition-colors duration-150 hover:text-[#ff927e] focus-visible:outline-3 focus-visible:outline-[#70d6b3] focus-visible:outline-offset-4 motion-reduce:transition-none" href="#connexion">Voir le jeu <span aria-hidden="true">→</span></a>
+        </article>
+        <article class="flex min-h-[238px] flex-col rounded-[18px] border border-[#344552] bg-[#1b2833] p-[22px]">
+          <div class="flex items-center justify-between gap-3"><span class="text-[1.8rem]" aria-hidden="true">🧩</span><span class="rounded-full border border-[#486457] px-2.5 py-1.5 text-[.78rem] text-[#70d6b3]">Mémoire</span></div>
+          <h3 class="mt-[18px] mb-2 text-[1.2rem]">Memory Match</h3>
+          <p class="mb-[22px] leading-[1.55] text-[#b5c2cb]">Retrouvez les paires et mettez votre mémoire à l'épreuve.</p>
+          <a class="mt-auto font-[750] text-[#ff765e] no-underline transition-colors duration-150 hover:text-[#ff927e] focus-visible:outline-3 focus-visible:outline-[#70d6b3] focus-visible:outline-offset-4 motion-reduce:transition-none" href="#connexion">Voir le jeu <span aria-hidden="true">→</span></a>
+        </article>
+        <article class="flex min-h-[238px] flex-col rounded-[18px] border border-[#344552] bg-[#1b2833] p-[22px]">
+          <div class="flex items-center justify-between gap-3"><span class="text-[1.8rem]" aria-hidden="true">♟️</span><span class="rounded-full border border-[#486457] px-2.5 py-1.5 text-[.78rem] text-[#70d6b3]">Réflexion</span></div>
+          <h3 class="mt-[18px] mb-2 text-[1.2rem]">Défi du jour</h3>
+          <p class="mb-[22px] leading-[1.55] text-[#b5c2cb]">Un nouveau défi à découvrir — contenu de démonstration.</p>
+          <a class="mt-auto font-[750] text-[#ff765e] no-underline transition-colors duration-150 hover:text-[#ff927e] focus-visible:outline-3 focus-visible:outline-[#70d6b3] focus-visible:outline-offset-4 motion-reduce:transition-none" href="#connexion">Bientôt disponible <span aria-hidden="true">→</span></a>
+        </article>
+      </div>
+    </section>
+
+    <section id="classement" aria-labelledby="titre-classement">
+      <div class="mt-12 mb-[18px] flex items-end justify-between gap-4 max-[520px]:mt-9 max-[520px]:flex-col max-[520px]:items-start">
+        <div>
+          <span class="text-[.8rem] font-extrabold uppercase tracking-[.12em] text-[#70d6b3]">La communauté</span>
+          <h2 id="titre-classement" class="text-[1.65rem] tracking-[-.03em]">Meilleurs joueurs</h2>
+        </div>
+        <p class="text-[#b5c2cb]">Exemple de classement — données fictives.</p>
+      </div>
+      <ol class="m-0 grid list-none grid-cols-3 gap-[14px] p-0 max-[760px]:grid-cols-1" aria-label="Exemple de classement des joueurs">
+        <li class="flex items-center gap-3 rounded-[14px] border border-[#344552] bg-[#15212a] p-4"><span class="grid size-[38px] shrink-0 place-items-center rounded-full bg-[#2c3b46] font-extrabold text-[#70d6b3]">1</span><span><strong>Camille</strong><small class="mt-[3px] block text-[#b5c2cb]">420 points · Or</small></span></li>
+        <li class="flex items-center gap-3 rounded-[14px] border border-[#344552] bg-[#15212a] p-4"><span class="grid size-[38px] shrink-0 place-items-center rounded-full bg-[#2c3b46] font-extrabold text-[#70d6b3]">2</span><span><strong>Samir</strong><small class="mt-[3px] block text-[#b5c2cb]">385 points · Argent</small></span></li>
+        <li class="flex items-center gap-3 rounded-[14px] border border-[#344552] bg-[#15212a] p-4"><span class="grid size-[38px] shrink-0 place-items-center rounded-full bg-[#2c3b46] font-extrabold text-[#70d6b3]">3</span><span><strong>Alex</strong><small class="mt-[3px] block text-[#b5c2cb]">340 points · Bronze</small></span></li>
+      </ol>
+    </section>
+  </main>
+
+  <footer id="connexion" class="border-t border-[#344552] py-6 text-[.9rem] text-[#b5c2cb]">
+    <div class="mx-auto w-full max-w-[1120px] px-5 max-[520px]:px-[14px]">Board Game Hub · Maquette Sprint 0 · Les jeux, scores et profils affichés sont des exemples.</div>
+  </footer>
+</body>
+</html>
